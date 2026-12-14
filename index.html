@@ -19,26 +19,29 @@
 <main id="main">
 <section class="hero frame" aria-labelledby="title">
 <div class="hero-copy"><p class="eyebrow">Bangkok Portraits</p><h1 id="title">Travel and vacation photography in Bangkok</h1><p class="hero-description">Natural portraits and candid photographs in Bangkok’s streets, markets and temples.</p><a class="text-link" href="#gallery">Gallery</a></div>
-<figure class="cover"><img src="0b204ef48a0fc59a4162.avif" alt="Portrait of a visitor beside a golden temple doorway in Bangkok" fetchpriority="high" width="1065" height="1600"></figure>
+<figure class="cover"><img id="cover-photo" alt="" fetchpriority="high" width="1065" height="1600"><noscript><img src="0b204ef48a0fc59a4162.avif" alt="A woman looks up at a golden temple column" width="1065" height="1600"></noscript><script>
+  // Cover photo: one is picked at random from this list on each visit. Edit the list to change the choices.
+  (function () {
+    var covers = [
+    ['0b204ef48a0fc59a4162.avif',1065,1600,'A woman looks up at a golden temple column'],
+    ['32895d3cba9d8b505407.avif',1065,1600,'A woman studies a lantern in warm light'],
+    ['ed13987c79d1c19c619f.avif',1065,1600,'A man sits by the river opposite Wat Arun'],
+    ['45e9f5d5dae7453721ea.avif',1065,1600,'A man in a patterned shirt stands below colorful decorations'],
+    ['0d61a92825bdbcdcb4a7.avif',1065,1600,'A woman stands against turquoise doors'],
+    ['d74334b5426269fdadbf.avif',1065,1600,'A woman poses against carved red doors'],
+    ['bc311659b6709c035697.avif',1065,1600,'A man sits beside a painted doorway'],
+    ['f87995e8d0e364ff560e.avif',1065,1600,'A man poses beside a colorful tuk-tuk']
+    ];
+    var pick = covers[Math.floor(Math.random() * covers.length)];
+    var img = document.getElementById('cover-photo');
+    img.width = pick[1]; img.height = pick[2]; img.alt = pick[3]; img.src = pick[0];
+  })();
+</script></figure>
 </section>
 <section class="introduction frame" aria-label="Your photographer"><p>I’m Tong, a professional Thai photographer based in Bangkok. I know the city very well. <strong>I speak English at a native level.</strong></p></section>
 <section class="offer" id="offer" aria-labelledby="offer-title"><div class="offer-inner frame"><div class="offer-copy"><h2 id="offer-title">Introductory <br>Offer</h2><p>Two-hour private photoshoot with 25 professionally edited, full-resolution JPEGs delivered within seven days.</p></div>
 <div class="rates"><table><thead><tr><th scope="col">Group size</th><th scope="col">Regular rate</th><th scope="col">Introductory rate</th></tr></thead><tbody><tr><th scope="row">1–2 people</th><td>฿6,000</td><td class="intro-rate">฿4,500</td></tr><tr><th scope="row">3–5 people</th><td>฿8,000</td><td class="intro-rate">฿6,500</td></tr></tbody></table><p class="offer-dates">Introductory rates apply to daytime photoshoots through <strong>December 31, 2026.</strong> Regular rates take effect January 1, 2027.</p><p class="fine-print">Prices are per group. Admission fees, transportation between locations and costume rentals are not included.</p><a class="light-link" href="#booking">Book a Photoshoot</a></div></div></section>
 <section class="gallery frame" id="gallery" aria-labelledby="gallery-title"><div class="section-heading"><h2 id="gallery-title">Gallery</h2><a class="text-link" href="#booking">Book a Photoshoot</a></div><ul class="photos">
-          <li><button type="button" title="20170806_3633"><img src="ff426c929dc281d04e60.avif" width="719" height="1080" alt="A person in a bright patterned shirt walks down a market street" loading="lazy" decoding="async"></button></li>
-          <li><button type="button" title="20160520_7823"><img src="d10743416d03733e02d9.avif" width="719" height="1080" alt="A runner in a gray shirt on a green path" loading="lazy" decoding="async"></button></li>
-          <li><button type="button" title="20160525_0131"><img src="ec1fffee903e70114a88.avif" width="1080" height="719" alt="A runner crosses a court in front of a green wall" loading="lazy" decoding="async"></button></li>
-          <li><button type="button" title="20170603_6763"><img src="474a3585eb5f873abf16.avif" width="719" height="1080" alt="People gather by the water under a row of lanterns" loading="lazy" decoding="async"></button></li>
-          <li><button type="button" title="20170917_0852"><img src="2af779f4611062445beb.avif" width="1080" height="719" alt="A man pauses with his hand near his mouth" loading="lazy" decoding="async"></button></li>
-          <li><button type="button" title="20171006_8001"><img src="fff1e3807e068de25b28.avif" width="1080" height="867" alt="A woman in a blue jacket against a patterned wall" loading="lazy" decoding="async"></button></li>
-          <li><button type="button" title="20171105_4036"><img src="c5247c5db0c0f9c301d6.avif" width="1080" height="719" alt="A man in a striped shirt eats with his hands" loading="lazy" decoding="async"></button></li>
-          <li><button type="button" title="20180630_9458"><img src="89165155f9f201e05d2d.avif" width="1080" height="719" alt="A monk in orange walks along a white wall" loading="lazy" decoding="async"></button></li>
-          <li><button type="button" title="20181111_4392"><img src="e384756369f8849fa861.avif" width="1000" height="667" alt="A woman in a yellow shirt looks at her phone" loading="lazy" decoding="async"></button></li>
-          <li><button type="button" title="20241215_0952"><img src="0390cbc558f0d332bce0.avif" width="721" height="1080" alt="A tattooed man sits facing an altar" loading="lazy" decoding="async"></button></li>
-          <li><button type="button" title="20251130_0178"><img src="e641a06bc6b95e271da2.avif" width="721" height="1080" alt="A close-up of a small gold detail on a shoulder" loading="lazy" decoding="async"></button></li>
-          <li><button type="button" title="20260102_0615"><img src="12407511c6ef7c607cd0.avif" width="1080" height="721" alt="A group gathers around a seated tattoo client" loading="lazy" decoding="async"></button></li>
-          <li><button type="button" title="20260211_0005"><img src="9b7396212be3fa52ae3d.avif" width="721" height="1080" alt="A seated man with a red head covering" loading="lazy" decoding="async"></button></li>
-          <li><button type="button" title="20171006_8152"><img src="6a1d62732fa5b6eaab26.avif" width="1080" height="647" alt="A woman sits on a scooter in a Bangkok lane" loading="lazy" decoding="async"></button></li>
           <li><button type="button" title="20261114_0143"><img src="a7c3bbd9fd646901a6f3.avif" width="1600" height="1065" alt="Four people pose by a wall of colorful signs in Bangkok" loading="lazy" decoding="async"></button></li>
           <li><button type="button" title="20261114_0745"><img src="ecd699c3b6cb9ee3483b.avif" width="1600" height="1065" alt="Friends share a meal at a Bangkok market" loading="lazy" decoding="async"></button></li>
           <li><button type="button" title="20261119_0225"><img src="308e743e2d0129322803.avif" width="1600" height="1065" alt="Two women pose by the river with Wat Arun behind them" loading="lazy" decoding="async"></button></li>
@@ -91,6 +94,20 @@
           <li><button type="button" title="20261209_0151"><img src="bc311659b6709c035697.avif" width="1065" height="1600" alt="A man sits beside a painted doorway" loading="lazy" decoding="async"></button></li>
           <li><button type="button" title="20261209_0169"><img src="ffb1805edb0bdc7f91c4.avif" width="1600" height="1065" alt="A man poses against green wooden doors" loading="lazy" decoding="async"></button></li>
           <li><button type="button" title="20261209_0292"><img src="0931574c9b3cb4fc45cd.avif" width="1600" height="1065" alt="A man leans against a wall of vertical metal panels" loading="lazy" decoding="async"></button></li>
+          <li><button type="button" title="20170806_3633"><img src="ff426c929dc281d04e60.avif" width="719" height="1080" alt="A person in a bright patterned shirt walks down a market street" loading="lazy" decoding="async"></button></li>
+          <li><button type="button" title="20160520_7823"><img src="d10743416d03733e02d9.avif" width="719" height="1080" alt="A runner in a gray shirt on a green path" loading="lazy" decoding="async"></button></li>
+          <li><button type="button" title="20160525_0131"><img src="ec1fffee903e70114a88.avif" width="1080" height="719" alt="A runner crosses a court in front of a green wall" loading="lazy" decoding="async"></button></li>
+          <li><button type="button" title="20170603_6763"><img src="474a3585eb5f873abf16.avif" width="719" height="1080" alt="People gather by the water under a row of lanterns" loading="lazy" decoding="async"></button></li>
+          <li><button type="button" title="20170917_0852"><img src="2af779f4611062445beb.avif" width="1080" height="719" alt="A man pauses with his hand near his mouth" loading="lazy" decoding="async"></button></li>
+          <li><button type="button" title="20171006_8001"><img src="fff1e3807e068de25b28.avif" width="1080" height="867" alt="A woman in a blue jacket against a patterned wall" loading="lazy" decoding="async"></button></li>
+          <li><button type="button" title="20171105_4036"><img src="c5247c5db0c0f9c301d6.avif" width="1080" height="719" alt="A man in a striped shirt eats with his hands" loading="lazy" decoding="async"></button></li>
+          <li><button type="button" title="20180630_9458"><img src="89165155f9f201e05d2d.avif" width="1080" height="719" alt="A monk in orange walks along a white wall" loading="lazy" decoding="async"></button></li>
+          <li><button type="button" title="20181111_4392"><img src="e384756369f8849fa861.avif" width="1000" height="667" alt="A woman in a yellow shirt looks at her phone" loading="lazy" decoding="async"></button></li>
+          <li><button type="button" title="20241215_0952"><img src="0390cbc558f0d332bce0.avif" width="721" height="1080" alt="A tattooed man sits facing an altar" loading="lazy" decoding="async"></button></li>
+          <li><button type="button" title="20251130_0178"><img src="e641a06bc6b95e271da2.avif" width="721" height="1080" alt="A close-up of a small gold detail on a shoulder" loading="lazy" decoding="async"></button></li>
+          <li><button type="button" title="20260102_0615"><img src="12407511c6ef7c607cd0.avif" width="1080" height="721" alt="A group gathers around a seated tattoo client" loading="lazy" decoding="async"></button></li>
+          <li><button type="button" title="20260211_0005"><img src="9b7396212be3fa52ae3d.avif" width="721" height="1080" alt="A seated man with a red head covering" loading="lazy" decoding="async"></button></li>
+          <li><button type="button" title="20171006_8152"><img src="6a1d62732fa5b6eaab26.avif" width="1080" height="647" alt="A woman sits on a scooter in a Bangkok lane" loading="lazy" decoding="async"></button></li>
           <li data-caption="Phuket"><button type="button" title="20190807_9705-Edit"><img src="dc97392053c2be2b3065.avif" width="1080" height="719" alt="A woman in a floral outfit stands on a boat" loading="lazy" decoding="async"></button><p class="photo-caption">Phuket</p></li>
           <li data-caption="Phuket"><button type="button" title="20190806_1976"><img src="e23a510422b30913b412.avif" width="1080" height="721" alt="A woman in sunglasses stands beside the water" loading="lazy" decoding="async"></button><p class="photo-caption">Phuket</p></li>
           <li data-caption="Phuket"><button type="button" title="20190805_3750-Edit"><img src="70cf05981366fa9fca4c.avif" width="1080" height="650" alt="A woman sits at a sunlit table by the sea" loading="lazy" decoding="async"></button><p class="photo-caption">Phuket</p></li>

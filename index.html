@@ -17,6 +17,13 @@ a.whatsapp{display:block;width:fit-content;text-decoration:none;margin-bottom:28
 
 .terms{margin-top:40px;color:var(--muted);font-size:13px;line-height:1.7;max-width:55ch}.terms p{margin:0}.terms .terms-title{text-transform:uppercase;letter-spacing:.12em;font-size:12px;margin-bottom:6px}
 </style>
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7ZLSFJBFND"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());gtag('config','G-7ZLSFJBFND');
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href');if(h.indexOf('wa.me')>-1){gtag('event','whatsapp_click',{link_url:h});}else if(h.indexOf('mailto:')===0){gtag('event','email_click',{link_url:h});}});
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>

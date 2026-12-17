@@ -48,7 +48,11 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
     ];
     var pick = covers[Math.floor(Math.random() * covers.length)];
     var img = document.getElementById('cover-photo');
-    img.width = pick[1]; img.height = pick[2]; img.alt = pick[3]; img.src = pick[0];
+    var base = pick[0].replace('.jpg', '');
+    img.width = pick[1]; img.height = pick[2]; img.alt = pick[3];
+    img.sizes = '(max-width: 650px) calc(100vw - 40px), 50vw';
+    img.srcset = base + '-600.webp 600w, ' + base + '-1000.webp 1000w';
+    img.src = base + '-1000.webp';
   })();
 </script></figure>
 </section>
